@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dumbo Gang Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="eyebrow">Por favor, no darle pan a Juanc</p>
+    <h1>Dumbo Gang Dashboard</h1>
+  </header>
+
+  <nav class="tabs" aria-label="Secciones principales">
+    <button id="tab-masto" class="tab-button active" type="button" data-tab="masto" aria-controls="masto" aria-selected="true">
+      Masto
+    </button>
+    <button id="tab-facu" class="tab-button" type="button" data-tab="facu" aria-controls="facu" aria-selected="false">
+      Facu
+    </button>
+  </nav>
+
+  <main>
+    <section id="masto" class="tab-panel active panel-masto" aria-labelledby="tab-masto">
+      <div class="panel-overlay"></div>
+      <article class="hero-card">
+        <p class="card-kicker">Informe capilar en tiempo real</p>
+        <h2 id="mastoTitle">Folículos restantes para la calvicie total</h2>
+        <div id="follicleCounter" class="mega-counter" aria-live="polite">0</div>
+        <p id="mastoJoke" class="joke-text"></p>
+        <div class="stats-grid" aria-label="Datos del contador capilar">
+          <div class="mini-card">
+            <span>Días transcurridos</span>
+            <strong id="daysElapsed">0</strong>
+          </div>
+          <div class="mini-card">
+            <span>Folículos perdidos</span>
+            <strong id="folliclesLost">0</strong>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="facu" class="tab-panel panel-facu" aria-labelledby="tab-facu">
+      <div class="panel-overlay"></div>
+      <article class="hero-card">
+        <p class="card-kicker">100% Real no fake</p>
+        <h2 id="facuStatus">Facu está dormido</h2>
+        <p id="argentinaTime" class="time-text" aria-live="polite">Hora actual en Argentina: --:--:--</p>
+        <div id="countdownBlock" class="countdown-card">
+          <span>Se despierta en</span>
+          <strong id="wakeCountdown">--:--:--</strong>
+        </div>
+        <div class="finger-card">
+          Cantidad de dedos: 9,75
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
